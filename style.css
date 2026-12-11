@@ -1,0 +1,102 @@
+/* ===== 1. VARIABLES: change a color here and the whole site updates ===== */
+:root {
+  --offwhite: #FAF8F4;
+  --beige: #E9E0D1;
+  --charcoal: #2B2B2B;
+  --gray: #7A7A7A;
+  --line: #D9D2C5;
+  --radius: 22px;
+}
+
+/* ===== 2. RESET AND BASE ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; } /* smooth scrolling under the sticky bar */
+body { font-family: "Segoe UI", system-ui, sans-serif; background: var(--offwhite); color: var(--charcoal); line-height: 1.7; }
+h1, h2, h3, h4 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; font-weight: 700; }
+h1 { font-size: clamp(2.2rem, 7vw, 3.6rem); margin-bottom: 8px; }
+h2 { font-size: clamp(1.8rem, 5vw, 2.4rem); margin-bottom: 24px; }
+h3 { font-size: 1.2rem; margin: 24px 0 10px; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; } /* photos fill their box without stretching */
+a { color: inherit; }
+
+/* ===== 3. LAYOUT HELPERS ===== */
+.container { width: min(1050px, 100% - 40px); margin: 0 auto; }
+.narrow { max-width: 680px; }
+.section { padding: 80px 0; }
+.section.alt { background: var(--beige); }
+.lead, .role { color: var(--gray); }
+.role { font-size: 1.1rem; margin-bottom: 18px; }
+.split { display: grid; gap: 36px; align-items: center; } /* stacked on phones */
+
+/* ===== 4. NAVIGATION ===== */
+.site-header { position: sticky; top: 0; z-index: 10; background: rgba(250, 248, 244, 0.95); border-bottom: 1px solid var(--line); }
+.bar { display: flex; justify-content: space-between; align-items: center; min-height: 60px; flex-wrap: wrap; }
+.brand { font-family: Georgia, serif; font-weight: 700; font-size: 1.3rem; text-decoration: none; }
+.menu-toggle { background: var(--charcoal); color: var(--offwhite); border: 0; padding: 8px 16px; border-radius: 999px; font: inherit; cursor: pointer; }
+#site-nav { display: none; width: 100%; flex-direction: column; padding-bottom: 12px; }
+#site-nav.open { display: flex; }
+#site-nav a { text-decoration: none; padding: 8px 0; color: var(--gray); transition: color 0.2s; }
+#site-nav a:hover, #site-nav a.active { color: var(--charcoal); font-weight: 600; }
+
+/* ===== 5. BUTTONS ===== */
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.btn { display: inline-block; padding: 12px 26px; border-radius: 999px; text-decoration: none; font-weight: 600; border: 2px solid var(--charcoal); transition: transform 0.2s, background 0.2s, color 0.2s; }
+.btn:hover { transform: translateY(-2px); }
+.btn-dark { background: var(--charcoal); color: var(--offwhite); }
+.btn-dark:hover { background: #000; }
+.btn-light:hover { background: var(--charcoal); color: var(--offwhite); }
+
+/* ===== 6. PHOTOS ===== */
+.photo { aspect-ratio: 1; max-width: 420px; width: 100%; justify-self: center; border-radius: var(--radius); overflow: hidden; background: var(--beige); border: 6px solid #fff; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12); }
+
+/* ===== 7. TIMELINE (education) ===== */
+.timeline { list-style: none; border-left: 3px solid var(--charcoal); margin-left: 8px; padding-left: 24px; }
+.timeline li { position: relative; display: grid; gap: 14px; padding-bottom: 34px; }
+.timeline li::before { content: ""; position: absolute; left: -33px; top: 8px; width: 14px; height: 14px; border-radius: 50%; background: var(--offwhite); border: 3px solid var(--charcoal); } /* the dot */
+.timeline img { height: 170px; border-radius: 16px; background: var(--beige); }
+.timeline h3 { margin-top: 0; }
+.tag { display: inline-block; margin-top: 6px; padding: 2px 14px; background: var(--beige); border-radius: 999px; font-size: 0.9rem; font-weight: 600; }
+
+/* ===== 8. CARDS (skills) ===== */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 18px; } /* auto-fits as many columns as the screen allows */
+.card { background: var(--offwhite); padding: 22px; border-radius: var(--radius); border: 1px solid var(--line); transition: transform 0.25s, box-shadow 0.25s; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1); }
+.icon { font-size: 1.8rem; }
+.card h4 { margin: 8px 0 4px; font-size: 1.1rem; }
+.card p { color: var(--gray); font-size: 0.95rem; }
+
+/* ===== 9. GALLERY (hobbies and achievements) ===== */
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 22px; }
+.gallery.two { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.hobby { background: var(--offwhite); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); transition: transform 0.25s; }
+.hobby:hover { transform: translateY(-4px); }
+.hobby img { height: 220px; background: var(--beige); }
+.hobby figcaption { padding: 18px 20px 22px; }
+.hobby h3 { margin: 0 0 6px; }
+.hobby p { color: var(--gray); font-size: 0.95rem; }
+
+/* ===== 10. CONTACT AND FOOTER ===== */
+.contact { list-style: none; margin-bottom: 22px; }
+.contact li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.contact a { font-weight: 600; }
+.site-footer { background: var(--charcoal); color: var(--offwhite); padding: 36px 0 20px; }
+.foot { display: grid; gap: 18px; }
+.site-footer nav a { margin-right: 14px; text-decoration: none; color: #cfc8ba; font-size: 0.95rem; }
+.site-footer nav a:hover { color: #fff; }
+.copy { text-align: center; margin-top: 24px; font-size: 0.85rem; color: #aaa; }
+
+/* Visible outline for keyboard users */
+a:focus-visible, button:focus-visible { outline: 3px solid var(--charcoal); outline-offset: 3px; }
+
+/* ===== 11. MEDIA QUERY: rules for tablets and computers (800px and wider) ===== */
+@media (min-width: 800px) {
+  .menu-toggle { display: none; }                       /* no menu button needed */
+  #site-nav { display: flex; flex-direction: row; width: auto; gap: 20px; padding: 0; }
+  .split { grid-template-columns: 1.2fr 1fr; }
+  .section > .split:has(> .photo:first-child) { grid-template-columns: 1fr 1.2fr; }
+  .timeline li { grid-template-columns: 220px 1fr; align-items: center; }
+  .foot { grid-template-columns: 1fr auto; align-items: center; }
+}
+
+/* People who turn off motion in their phone settings get no animation */
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }

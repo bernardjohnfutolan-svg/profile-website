@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<!-- HTML = structure. CSS (style.css) = look. JS (script.js) = small behaviors. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- fits phone screens -->
+  <title>Bernard John J. Futolan | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- STICKY NAVIGATION: each href="#id" jumps to the section with that id -->
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="#home">BJF</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME -->
+    <section id="home" class="section hero">
+      <div class="container split">
+        <div>
+          <h1>Bernard John J. Futolan</h1>
+          <p class="role">Computer Science Student | Aspiring Software Engineer</p>
+          <p>Welcome to my personal portfolio! I'm Bernard John J. Futolan, a Computer Science student from Norala, South Cotabato. This website is a little introduction to who I am, my educational journey, my skills, achievements, and the things I enjoy. Feel free to explore and get to know me better!</p>
+          <div class="buttons">
+            <a class="btn btn-dark" href="#about">Explore My Profile</a>
+            <a class="btn btn-light" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <figure class="photo"><img src="profile.jpg" alt="Portrait of Bernard John J. Futolan"></figure>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="section alt">
+      <div class="container split">
+        <figure class="photo"><img src="about.jpg" alt="Bernard John J. Futolan in a casual photo"></figure>
+        <div>
+          <h2>A Little About Me</h2>
+          <p>I'm Bernard, an 18-year-old Computer Science student from Norala, South Cotabato. I consider myself a relaxed and easygoing person who can adapt to different situations. Being the eldest in a family of seven has taught me to become responsible, independent, and understanding of the challenges that come with life. Despite the difficulties, I continue to work toward my goals and dreams. My biggest ambition is to become a Software Engineer, and I see every learning experience as another step toward achieving it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION: an ordered list (ol) because the order matters -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2>My Educational Journey</h2>
+        <ol class="timeline">
+          <li>
+            <img src="elementary.jpg" alt="Memory from Tomas V. Balayon Sr. Elementary School">
+            <div><h3>Tomas V. Balayon Sr. Elementary School</h3><p>Elementary Education</p><p class="tag">Grade 6 Valedictorian</p></div>
+          </li>
+          <li>
+            <img src="junior-high.jpg" alt="Memory from Norala National High School, Junior High">
+            <div><h3>Norala National High School</h3><p>Junior High School</p><p class="tag">With High Honors from Grade 9 onward</p></div>
+          </li>
+          <li>
+            <img src="senior-high.jpg" alt="Memory from Norala National High School, Senior High">
+            <div><h3>Norala National High School</h3><p>Senior High School</p><p class="tag">With High Honors, Grade 9 to Grade 12</p></div>
+          </li>
+          <li>
+            <img src="college.jpg" alt="Photo at Sultan Kudarat State University">
+            <div><h3>Sultan Kudarat State University</h3><p>Current College Education</p><p class="tag">Bachelor of Science in Computer Science</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>My Skills and Abilities</h2>
+        <p class="lead">I'm still learning, and these are skills I keep improving.</p>
+        <h3>Technical Skills</h3>
+        <div class="cards">
+          <article class="card"><span class="icon" aria-hidden="true">🐍</span><h4>Basic Python</h4><p>Learning the basics and practicing with small programs.</p></article>
+          <article class="card"><span class="icon" aria-hidden="true">💻</span><h4>Basic Programming</h4><p>Building a foundation in logic, variables, and problem solving.</p></article>
+        </div>
+        <h3>Personal Skills</h3>
+        <div class="cards">
+          <article class="card"><span class="icon" aria-hidden="true">🔄</span><h4>Adaptability</h4><p>I adjust easily to new situations.</p></article>
+          <article class="card"><span class="icon" aria-hidden="true">🧩</span><h4>Problem-Solving</h4><p>I enjoy figuring out how to fix things.</p></article>
+          <article class="card"><span class="icon" aria-hidden="true">🤝</span><h4>Teamwork</h4><p>I work well with others toward a shared goal.</p></article>
+          <article class="card"><span class="icon" aria-hidden="true">⏰</span><h4>Time Management</h4><p>I keep improving how I plan my tasks.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HOBBIES -->
+    <section id="hobbies" class="section">
+      <div class="container">
+        <h2>Things I Enjoy</h2>
+        <div class="gallery">
+          <figure class="hobby"><img src="music.jpg" alt="Listening to music"><figcaption><h3>Listening to Music</h3><p>Music helps me relax, enjoy my free time, and improve my mood.</p></figcaption></figure>
+          <figure class="hobby"><img src="gaming.jpg" alt="Playing online games"><figcaption><h3>Playing Online Games</h3><p>I enjoy playing online games for entertainment and as a way to connect with others.</p></figcaption></figure>
+          <figure class="hobby"><img src="movies.jpg" alt="Watching movies"><figcaption><h3>Watching Movies</h3><p>I enjoy watching movies because they let me explore different stories, characters, and experiences.</p></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ACHIEVEMENTS -->
+    <section id="achievements" class="section alt">
+      <div class="container">
+        <h2>Milestones and Achievements</h2>
+        <div class="gallery two">
+          <figure class="hobby"><img src="valedictorian.jpg" alt="Grade 6 Valedictorian certificate or medal"><figcaption><h3>Grade 6 Valedictorian</h3><p>Tomas V. Balayon Sr. Elementary School</p></figcaption></figure>
+          <figure class="hobby"><img src="honors.jpg" alt="With High Honors certificate"><figcaption><h3>With High Honors</h3><p>Grade 9 to Grade 12, Norala National High School</p></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT -->
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2>Let's Connect</h2>
+        <ul class="contact">
+          <li><strong>Name:</strong> Bernard John J. Futolan</li>
+          <!-- mailto: opens the email app -->
+          <li><strong>Email:</strong> <a href="mailto:bernardjohnfutolan@sksu.edu.ph">bernardjohnfutolan@sksu.edu.ph</a></li>
+          <!-- TODO: replace the link below with your real Facebook profile URL -->
+          <li><strong>Facebook:</strong> <a href="https://www.facebook.com/" target="_blank" rel="noopener">Bernard John</a></li>
+        </ul>
+        <p>Thank you for taking the time to visit my portfolio. I'm always open to learning, connecting with others, and discovering new opportunities. Feel free to reach out!</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <div><strong>Bernard John J. Futolan</strong><br>Computer Science Student</div>
+      <nav aria-label="Footer"><a href="#home">Home</a> <a href="#about">About</a> <a href="#education">Education</a> <a href="#skills">Skills</a> <a href="#hobbies">Hobbies</a> <a href="#achievements">Achievements</a> <a href="#contact">Contact</a></nav>
+    </div>
+    <p class="copy">&copy; 2026 Bernard John J. Futolan. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
